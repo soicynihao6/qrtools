@@ -1,5 +1,6 @@
-export default {
-  base: './',
-  build: { target: 'es2019' },
-  server: { host: true }
-};
+
+import { defineConfig } from 'vite'
+
+export default defineConfig({
+  base: '/qrtools/',
+})
